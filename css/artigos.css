@@ -1,0 +1,433 @@
+/* =========================================
+   ARTIGOS — Cards + Modal + Filtros
+   ========================================= */
+
+/* ------ Section wrapper ------ */
+.artigos-secao {
+    padding: 5rem 0;
+    background: #F8F7F4;
+}
+
+/* ------ Grid ------ */
+.artigos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
+}
+
+@media (max-width: 900px) {
+    .artigos-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+    .artigos-grid { grid-template-columns: 1fr; }
+}
+
+/* ------ Card ------ */
+.artigo-card {
+    background: #ffffff;
+    border-radius: 3px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 1px solid #E0DFDB;
+    opacity: 0;
+    translate: 0 28px;
+    transition: opacity 0.5s ease, translate 0.5s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    outline: none;
+}
+
+.artigo-card.is-visible {
+    opacity: 1;
+    translate: 0 0;
+}
+
+.artigo-card:hover {
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    border-color: #C8900A;
+}
+
+.artigo-card:focus-visible {
+    outline: 2px solid #C8900A;
+    outline-offset: 2px;
+}
+
+/* Card image */
+.artigo-card-img-wrap {
+    position: relative;
+    height: 196px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.artigo-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.55s ease;
+    display: block;
+}
+
+.artigo-card:hover .artigo-card-img {
+    transform: scale(1.06);
+}
+
+.artigo-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.08) 55%, transparent 100%);
+    pointer-events: none;
+}
+
+.artigo-card-area {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: #C8900A;
+    background: rgba(0,0,0,0.82);
+    padding: 3px 9px;
+    border-radius: 2px;
+}
+
+/* Card body */
+.artigo-card-body {
+    padding: 1.25rem 1.4rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 0.5rem;
+}
+
+.artigo-card-data {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    color: #999;
+    letter-spacing: 0.03em;
+}
+
+.artigo-card-titulo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #0C0C0C;
+    line-height: 1.35;
+    margin: 0;
+}
+
+.artigo-card-resumo {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.83rem;
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+    flex: 1;
+}
+
+.artigo-card-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #C8900A;
+    letter-spacing: 0.04em;
+    margin-top: 0.3rem;
+}
+
+.artigo-card-cta svg {
+    width: 13px;
+    height: 13px;
+    transition: transform 0.2s ease;
+}
+
+.artigo-card:hover .artigo-card-cta svg {
+    transform: translateX(4px);
+}
+
+/* ------ Filter tabs ------ */
+.artigos-filtros {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 2.5rem;
+}
+
+.artigos-filtro-tab {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.76rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    padding: 7px 16px;
+    border-radius: 2px;
+    border: 1px solid #E0DFDB;
+    background: transparent;
+    color: #666;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    line-height: 1;
+}
+
+.artigos-filtro-tab:hover {
+    border-color: #C8900A;
+    color: #C8900A;
+}
+
+.artigos-filtro-tab.is-active {
+    background: #C8900A;
+    border-color: #C8900A;
+    color: #fff;
+}
+
+/* ------ Ver mais ------ */
+.artigos-ver-mais {
+    text-align: center;
+    margin-top: 2.8rem;
+}
+
+.artigos-ver-mais a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: #C8900A;
+    text-decoration: none;
+    border: 1px solid rgba(200,144,10,0.45);
+    padding: 11px 26px;
+    border-radius: 2px;
+    transition: all 0.25s ease;
+}
+
+.artigos-ver-mais a:hover {
+    background: #C8900A;
+    color: #fff;
+}
+
+.artigos-vazio {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    color: #999;
+    text-align: center;
+    padding: 3rem 0;
+    grid-column: 1 / -1;
+}
+
+/* ------ Modal ------ */
+.artigo-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9000;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.28s ease;
+}
+
+.artigo-modal.is-open {
+    pointer-events: auto;
+    opacity: 1;
+}
+
+.artigo-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.72);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+
+.artigo-modal-inner {
+    position: relative;
+    z-index: 1;
+    background: #ffffff;
+    width: 92%;
+    max-width: 700px;
+    max-height: 90vh;
+    overflow-y: auto;
+    margin: 5vh auto;
+    border-radius: 3px;
+    box-shadow: 0 24px 80px rgba(0,0,0,0.4);
+    transform: translateY(22px);
+    transition: transform 0.35s cubic-bezier(.22,.68,0,1.18);
+    scrollbar-width: thin;
+    scrollbar-color: #E0DFDB transparent;
+}
+
+.artigo-modal.is-open .artigo-modal-inner {
+    transform: translateY(0);
+}
+
+.artigo-modal-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 10;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.52);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    transition: background 0.2s ease;
+}
+
+.artigo-modal-close:hover {
+    background: rgba(0,0,0,0.85);
+}
+
+.artigo-modal-close svg {
+    width: 17px;
+    height: 17px;
+}
+
+.artigo-modal-img-wrap {
+    position: relative;
+    height: 240px;
+    overflow: hidden;
+}
+
+.artigo-modal-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.artigo-modal-img-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.45) 0%, transparent 55%);
+    pointer-events: none;
+}
+
+.artigo-modal-content {
+    padding: 2rem 2.2rem 2.6rem;
+}
+
+.artigo-modal-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 0.9rem;
+    flex-wrap: wrap;
+}
+
+.artigo-modal-area {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.67rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #C8900A;
+    border: 1px solid rgba(200,144,10,0.4);
+    padding: 3px 9px;
+    border-radius: 2px;
+}
+
+.artigo-modal-data {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.73rem;
+    color: #999;
+}
+
+.artigo-modal-titulo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #0C0C0C;
+    line-height: 1.25;
+    margin: 0 0 1.4rem;
+}
+
+.artigo-modal-corpo p {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    color: #444;
+    line-height: 1.78;
+    margin: 0 0 1rem;
+}
+
+.artigo-modal-corpo p:last-child {
+    margin-bottom: 0;
+}
+
+.artigo-modal-footer {
+    margin-top: 2rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid #EBEBEB;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.artigo-modal-footer p {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.72rem;
+    color: #aaa;
+    line-height: 1.5;
+    margin: 0;
+    flex: 1;
+    min-width: 180px;
+}
+
+.artigo-modal-wp {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #25D366;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 2px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+    flex-shrink: 0;
+}
+
+.artigo-modal-wp:hover {
+    background: #1da855;
+}
+
+.artigo-modal-wp svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+}
+
+@media (max-width: 600px) {
+    .artigo-modal-content {
+        padding: 1.4rem 1.3rem 1.8rem;
+    }
+    .artigo-modal-titulo {
+        font-size: 1.4rem;
+    }
+    .artigo-modal-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .artigo-modal-wp {
+        width: 100%;
+        justify-content: center;
+    }
+}

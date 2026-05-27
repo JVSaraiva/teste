@@ -1,0 +1,668 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="João Romitti Advocacia — Advocacia previdenciária com atuação em aposentadorias, INSS, BPC/LOAS, revisões e planejamento previdenciário.">
+<title>João Romitti Advocacia | Direito Previdenciário</title>
+
+<link rel="icon" type="image/png" href="kit/logo nova.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/direito-previdenciario.css">
+<link rel="stylesheet" href="css/artigos.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="container">
+        <a href="index.html" class="logo" aria-label="João Romitti Advocacia">
+            <img src="kit/jr.png" alt="JR" class="logo-jr">
+            <span class="logo-divisor"></span>
+            <span class="logo-texto">
+                <span class="logo-nome">João Romitti</span>
+                <span class="logo-tagline">Advocacia</span>
+            </span>
+        </a>
+        <nav class="desktop-nav" aria-label="Menu principal">
+            <div class="nav-item">
+                <button class="nav-link" aria-haspopup="true">Áreas de Atuação<svg class="nav-link-chevron" viewBox="0 0 10 10"><polyline points="1,3 5,7 9,3"/></svg></button>
+                <div class="nav-dropdown" role="menu">
+                    <a href="direito-trabalhista.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 7H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></span><span><span class="nav-dd-nome">Direito Trabalhista</span><span class="nav-dd-desc">Rescisão, FGTS, horas extras, acidente de trabalho</span></span></a>
+                    <a href="direito-previdenciario.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></span><span><span class="nav-dd-nome">Direito Previdenciário</span><span class="nav-dd-desc">Aposentadoria, benefícios do INSS, revisão e planejamento</span></span></a>
+                    <a href="direito-recuperacao-credito.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></span><span><span class="nav-dd-nome">Recuperação de Crédito</span><span class="nav-dd-desc">Negativação indevida, cobranças abusivas, dívidas prescritas</span></span></a>
+                    <a href="direito-familia-sucessao.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span><span><span class="nav-dd-nome">Família e Sucessão</span><span class="nav-dd-desc">Divórcio, guarda, pensão, inventário e planejamento patrimonial</span></span></a>
+                </div>
+            </div>
+            <div class="nav-item"><a href="index.html#sobre" class="nav-link">O Escritório</a></div>
+            <div class="nav-item"><a href="index.html#contato" class="nav-link">Contato</a></div>
+        </nav>
+        <div class="header-actions">
+            <a href="https://wa.me/5500000000000" class="header-btn-wp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consulta gratuita</a>
+        </div>
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span></button>
+    </div>
+</header>
+<!-- MOBILE DRAWER -->
+<div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
+<div class="drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Menu de navegação">
+    <div class="drawer-header">
+        <a href="index.html" class="logo" aria-label="João Romitti Advocacia">
+            <img src="kit/jr.png" alt="JR" class="logo-jr">
+            <span class="logo-divisor"></span>
+            <span class="logo-texto">
+                <span class="logo-nome">João Romitti</span>
+                <span class="logo-tagline">Advocacia</span>
+            </span>
+        </a>
+        <button class="drawer-close" id="drawerClose" aria-label="Fechar menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="drawer-body">
+        <div class="drawer-nav-item">
+            <button class="drawer-trigger" id="drawerAreasBtn" aria-expanded="false" aria-controls="drawerAreasSubmenu">Áreas de Atuação<svg viewBox="0 0 10 10"><polyline points="1,3 5,7 9,3"/></svg></button>
+            <div class="drawer-submenu" id="drawerAreasSubmenu">
+                <a href="direito-trabalhista.html" class="drawer-sub-link">Direito Trabalhista</a>
+                <a href="direito-previdenciario.html" class="drawer-sub-link">Direito Previdenciário</a>
+                <a href="direito-recuperacao-credito.html" class="drawer-sub-link">Recuperação de Crédito</a>
+                <a href="direito-familia-sucessao.html" class="drawer-sub-link">Família e Sucessão</a>
+            </div>
+        </div>
+        <div class="drawer-nav-item"><a href="index.html#sobre" class="drawer-trigger">O Escritório</a></div>
+        <div class="drawer-nav-item"><a href="index.html#contato" class="drawer-trigger">Contato</a></div>
+    </div>
+    <div class="drawer-footer">
+        <a href="https://wa.me/5500000000000" class="drawer-btn-wp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consulta gratuita</a>
+    </div>
+</div>
+
+<!-- ============================================
+     HERO — CINEMATOGRÁFICO
+     ============================================ -->
+<section class="hero" id="topo">
+    <video class="hero-video" autoplay loop muted playsinline>
+        <source src="assets/videos/8794903-uhd_4096_2160_24fps.mp4" type="video/mp4">
+    </video>
+    <div class="hero-video-overlay"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-bg"></div>
+
+    <div class="container">
+        <div class="hero-content">
+            <span class="hero-eyebrow">Direito Previdenciário</span>
+            <h1>Advocacia previdenciária com <em>estratégia, segurança</em> e atendimento humanizado.</h1>
+            <p class="hero-subtitulo">Atuação em aposentadorias, benefícios do INSS, revisões, BPC/LOAS e planejamento previdenciário. Cada caso recebe análise individual, com base técnica e atenção ao que importa para você.</p>
+            <div class="hero-botoes">
+                <a href="https://wa.me/5500000000000" class="btn btn-primario" target="_blank" rel="noopener">Falar com especialista</a>
+                <a href="#areas" class="btn btn-secundario">Conhecer atuação</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-scroll">
+        <span>Continue</span>
+        <div class="hero-scroll-linha"></div>
+    </div>
+</section>
+
+<!-- ============================================
+     PROBLEMAS — LISTA EM GRID
+     ============================================ -->
+<section class="problemas" id="problemas">
+    <div class="container">
+        <div class="section-header center">
+            <span class="subtitulo-secao">Situações Atendidas</span>
+            <h2>Problemas previdenciários que <em>tratamos no dia a dia</em></h2>
+            <p>Se você se identifica com alguma das situações abaixo, é possível buscar uma solução técnica e estruturada.</p>
+        </div>
+
+        <div class="problemas-grid">
+            <article class="problema-item">
+                <span class="numero">— 01</span>
+                <h3>Benefício negado pelo INSS</h3>
+                <p>Análise do indeferimento, identificação do motivo da negativa e definição do caminho correto para reverter a decisão.</p>
+            </article>
+
+            <article class="problema-item">
+                <span class="numero">— 02</span>
+                <h3>Aposentadoria em dúvida</h3>
+                <p>Avaliação do tempo de contribuição, da modalidade mais vantajosa e do momento certo para requerer o benefício.</p>
+            </article>
+
+            <article class="problema-item">
+                <span class="numero">— 03</span>
+                <h3>Erro ou inconsistência no CNIS</h3>
+                <p>Revisão do extrato previdenciário, correção de vínculos, períodos e remunerações ausentes ou incorretos.</p>
+            </article>
+
+            <article class="problema-item">
+                <span class="numero">— 04</span>
+                <h3>Contribuições em atraso</h3>
+                <p>Orientação sobre regularização, recolhimento retroativo e aproveitamento de períodos para fins previdenciários.</p>
+            </article>
+
+            <article class="problema-item">
+                <span class="numero">— 05</span>
+                <h3>Revisão de benefício concedido</h3>
+                <p>Análise da renda mensal inicial, dos cálculos aplicados e da possibilidade de aumentar o valor recebido.</p>
+            </article>
+
+            <article class="problema-item">
+                <span class="numero">— 06</span>
+                <h3>Demora ou silêncio do INSS</h3>
+                <p>Atuação para impulsionar processos administrativos parados e adoção das medidas cabíveis quando necessário.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     ÁREAS DE ATUAÇÃO — CARDS ALTOS NWADV
+     ============================================ -->
+<section class="areas" id="areas">
+    <div class="container">
+        <div class="areas-header-row">
+            <div class="section-header">
+                <span class="subtitulo-secao">Áreas de Atuação</span>
+                <h2>Atuação dedicada ao <em>Direito Previdenciário</em></h2>
+                <p>Atendimento técnico em benefícios do Regime Geral de Previdência Social, tanto na esfera administrativa quanto judicial.</p>
+            </div>
+        </div>
+
+        <div class="areas-grid">
+
+            <!-- Card 1 -->
+            <article class="area-card">
+                <div class="area-card-bg"></div>
+                <div class="area-card-numero">01</div>
+                <div class="area-card-ornamento">
+                    <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="30"/><circle cx="40" cy="40" r="20"/></svg>
+                </div>
+                <div class="area-card-content">
+                    <span class="area-card-categoria">Benefício</span>
+                    <h3>Aposentadoria por idade</h3>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="area-card">
+                <div class="area-card-bg"></div>
+                <div class="area-card-numero">02</div>
+                <div class="area-card-ornamento">
+                    <svg viewBox="0 0 80 80"><rect x="15" y="15" width="50" height="50"/><rect x="25" y="25" width="30" height="30"/></svg>
+                </div>
+                <div class="area-card-content">
+                    <span class="area-card-categoria">Benefício</span>
+                    <h3>Aposentadoria por tempo de contribuição</h3>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="area-card">
+                <div class="area-card-bg"></div>
+                <div class="area-card-numero">03</div>
+                <div class="area-card-ornamento">
+                    <svg viewBox="0 0 80 80"><path d="M40 10 L70 40 L40 70 L10 40 Z"/><path d="M40 22 L58 40 L40 58 L22 40 Z"/></svg>
+                </div>
+                <div class="area-card-content">
+                    <span class="area-card-categoria">Especial</span>
+                    <h3>Aposentadoria especial</h3>
+                </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="area-card">
+                <div class="area-card-bg"></div>
+                <div class="area-card-numero">04</div>
+                <div class="area-card-ornamento">
+                    <svg viewBox="0 0 80 80"><path d="M10 40 Q40 10 70 40 Q40 70 10 40 Z"/><circle cx="40" cy="40" r="8"/></svg>
+                </div>
+                <div class="area-card-content">
+                    <span class="area-card-categoria">Rural</span>
+                    <h3>Aposentadoria rural</h3>
+                </div>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="area-card">
+                <div class="area-card-bg"></div>
+                <div class="area-card-numero">05</div>
+                <div class="area-card-ornamento">
+                    <svg viewBox="0 0 80 80"><path d="M40 12 L62 25 L62 50 L40 65 L18 50 L18 25 Z"/></svg>
+                </div>
+                <div class="area-card-content">
+                    <span class="area-card-categoria">Assistencial</span>
+                    <h3>BPC / LOAS</h3>
+                </div>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="area-card">
+                <div class="area-card-bg"></div>
+                <div class="area-card-numero">06</div>
+                <div class="area-card-ornamento">
+                    <svg viewBox="0 0 80 80"><line x1="40" y1="10" x2="40" y2="70"/><line x1="10" y1="40" x2="70" y2="40"/><circle cx="40" cy="40" r="22"/></svg>
+                </div>
+                <div class="area-card-content">
+                    <span class="area-card-categoria">Incapacidade</span>
+                    <h3>Auxílio-doença</h3>
+                </div>
+            </article>
+
+            <!-- Card 7 -->
+            <article class="area-card">
+                <div class="area-card-bg"></div>
+                <div class="area-card-numero">07</div>
+                <div class="area-card-ornamento">
+                    <svg viewBox="0 0 80 80"><circle cx="30" cy="35" r="14"/><circle cx="50" cy="35" r="14"/></svg>
+                </div>
+                <div class="area-card-content">
+                    <span class="area-card-categoria">Dependentes</span>
+                    <h3>Pensão por morte</h3>
+                </div>
+            </article>
+
+            <!-- Card 8 -->
+            <article class="area-card">
+                <div class="area-card-bg"></div>
+                <div class="area-card-numero">08</div>
+                <div class="area-card-ornamento">
+                    <svg viewBox="0 0 80 80"><path d="M40 14 Q56 30 56 46 Q56 62 40 66 Q24 62 24 46 Q24 30 40 14 Z"/></svg>
+                </div>
+                <div class="area-card-content">
+                    <span class="area-card-categoria">Maternidade</span>
+                    <h3>Salário-maternidade</h3>
+                </div>
+            </article>
+
+            <!-- Card 9 -->
+            <article class="area-card">
+                <div class="area-card-bg"></div>
+                <div class="area-card-numero">09</div>
+                <div class="area-card-ornamento">
+                    <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="28"/><path d="M28 40 L36 48 L52 32"/></svg>
+                </div>
+                <div class="area-card-content">
+                    <span class="area-card-categoria">Revisão</span>
+                    <h3>Revisão de benefícios</h3>
+                </div>
+            </article>
+
+            <!-- Card 10 -->
+            <article class="area-card">
+                <div class="area-card-bg"></div>
+                <div class="area-card-numero">10</div>
+                <div class="area-card-ornamento">
+                    <svg viewBox="0 0 80 80"><path d="M20 60 L20 30 L40 14 L60 30 L60 60 Z"/><line x1="35" y1="60" x2="35" y2="42"/><line x1="45" y1="60" x2="45" y2="42"/></svg>
+                </div>
+                <div class="area-card-content">
+                    <span class="area-card-categoria">Estratégia</span>
+                    <h3>Planejamento previdenciário</h3>
+                </div>
+            </article>
+
+            <!-- Card 11 -->
+            <article class="area-card">
+                <div class="area-card-bg"></div>
+                <div class="area-card-numero">11</div>
+                <div class="area-card-ornamento">
+                    <svg viewBox="0 0 80 80"><rect x="20" y="22" width="40" height="38"/><line x1="28" y1="32" x2="52" y2="32"/><line x1="28" y1="42" x2="52" y2="42"/><line x1="28" y1="52" x2="44" y2="52"/></svg>
+                </div>
+                <div class="area-card-content">
+                    <span class="area-card-categoria">Regularização</span>
+                    <h3>Regularização de contribuições</h3>
+                </div>
+            </article>
+
+            <!-- Card 12 -->
+            <article class="area-card">
+                <div class="area-card-bg"></div>
+                <div class="area-card-numero">12</div>
+                <div class="area-card-ornamento">
+                    <svg viewBox="0 0 80 80"><path d="M40 12 L60 22 L60 42 Q60 58 40 68 Q20 58 20 42 L20 22 Z"/></svg>
+                </div>
+                <div class="area-card-content">
+                    <span class="area-card-categoria">Judicial</span>
+                    <h3>Mandado de segurança previdenciário</h3>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     SOBRE O ADVOGADO
+     ============================================ -->
+<section class="sobre" id="sobre">
+    <div class="container">
+        <div class="sobre-conteudo">
+            <div class="sobre-foto-wrapper">
+                <div class="sobre-foto-decoracao"></div>
+                <div class="sobre-foto-marca"></div>
+                <div class="sobre-foto">
+                    <img src="IMAGENS/profissional.jpeg" alt="Dr. João Romitti" class="foto-profissional">
+                </div>
+            </div>
+
+            <div class="sobre-texto">
+                <span class="subtitulo-secao">Sobre o Profissional</span>
+                <h2>Dr. <em>João Romitti</em></h2>
+                <div class="sobre-oab">Advogado Previdenciarista &nbsp;·&nbsp; OAB/UF nº XXXXX</div>
+
+                <p>Atuação dedicada ao Direito Previdenciário, com foco em casos envolvendo o INSS, aposentadorias, revisões e benefícios assistenciais. O trabalho é construído a partir do estudo aprofundado de cada caso, da análise minuciosa dos documentos e da elaboração de uma estratégia adequada à situação real do segurado.</p>
+
+                <div class="sobre-divisor"></div>
+
+                <p>O atendimento é direto, técnico e sem promessas vazias. O segurado recebe informações claras sobre o que pode ser feito, quais são as possibilidades e como cada etapa será conduzida — seja na esfera administrativa, seja na judicial.</p>
+
+                <div class="sobre-acoes">
+                    <a href="https://wa.me/5500000000000" class="btn btn-arrow" target="_blank" rel="noopener">Iniciar atendimento</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     ATENDIMENTO — PROCESSO EM GRID
+     ============================================ -->
+<section class="atendimento" id="atendimento">
+    <div class="container">
+        <div class="section-header center">
+            <span class="subtitulo-secao">Passo a Passo</span>
+            <h2>Como funciona <em>o atendimento</em></h2>
+            <p>Um processo organizado para que você compreenda cada etapa, do primeiro contato à resolução do caso.</p>
+        </div>
+
+        <div class="passos">
+            <div class="passo">
+                <span class="passo-numero">01</span>
+                <h3>Contato pelo WhatsApp</h3>
+                <p>Você envia uma mensagem com um breve relato da sua situação para que o caso seja recebido pelo escritório.</p>
+            </div>
+
+            <div class="passo">
+                <span class="passo-numero">02</span>
+                <h3>Análise inicial</h3>
+                <p>Primeira avaliação da situação e dos documentos, para verificar a viabilidade técnica do atendimento.</p>
+            </div>
+
+            <div class="passo">
+                <span class="passo-numero">03</span>
+                <h3>Consulta estratégica</h3>
+                <p>Reunião presencial ou online para aprofundar o caso, esclarecer dúvidas e apresentar os caminhos possíveis.</p>
+            </div>
+
+            <div class="passo">
+                <span class="passo-numero">04</span>
+                <h3>Definição da solução</h3>
+                <p>Apresentação da estratégia jurídica adequada e dos próximos passos, com transparência sobre prazos e custos.</p>
+            </div>
+
+            <div class="passo">
+                <span class="passo-numero">05</span>
+                <h3>Protocolo do pedido</h3>
+                <p>Ingresso do requerimento junto ao INSS ou da ação na Justiça Federal, conforme a estratégia definida.</p>
+            </div>
+
+            <div class="passo">
+                <span class="passo-numero">06</span>
+                <h3>Acompanhamento</h3>
+                <p>Atualizações regulares sobre o andamento, com comunicação direta a cada movimentação relevante.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     DIFERENCIAIS
+     ============================================ -->
+<section class="diferenciais">
+    <div class="container">
+        <div class="section-header center">
+            <span class="subtitulo-secao">Diferenciais</span>
+            <h2>O que <em>orienta o trabalho</em></h2>
+            <p>Princípios presentes em todo atendimento, do primeiro contato à conclusão do caso.</p>
+        </div>
+
+        <div class="diferenciais-grid">
+            <div class="diferencial">
+                <div class="icone">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg>
+                </div>
+                <h3>Atendimento personalizado</h3>
+                <p>Cada caso é analisado de forma individual, respeitando a história e as particularidades do segurado.</p>
+            </div>
+
+            <div class="diferencial">
+                <div class="icone">
+                    <svg viewBox="0 0 24 24"><path d="M21 12c0 4.4-4 8-9 8-1.4 0-2.8-.3-4-.8L3 21l1.8-4.2C4.3 15.5 3 13.8 3 12c0-4.4 4-8 9-8s9 3.6 9 8z"/></svg>
+                </div>
+                <h3>Comunicação clara</h3>
+                <p>Explicações em linguagem acessível, sem termos rebuscados ou informações ocultas no meio do caminho.</p>
+            </div>
+
+            <div class="diferencial">
+                <div class="icone">
+                    <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 2L4 6v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V6l-8-4z"/></svg>
+                </div>
+                <h3>Estratégia jurídica</h3>
+                <p>Definição de um caminho técnico para cada caso, considerando legislação, jurisprudência e perfil do segurado.</p>
+            </div>
+
+            <div class="diferencial">
+                <div class="icone">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M2 12c2-5 6-7 10-7s8 2 10 7c-2 5-6 7-10 7s-8-2-10-7z"/></svg>
+                </div>
+                <h3>Transparência</h3>
+                <p>Informações claras sobre andamento, prazos, custos e expectativas reais a respeito do caso.</p>
+            </div>
+
+            <div class="diferencial">
+                <div class="icone">
+                    <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path d="M9 22V12h6v10"/></svg>
+                </div>
+                <h3>Atuação administrativa e judicial</h3>
+                <p>Acompanhamento desde o pedido inicial no INSS até a discussão do tema perante a Justiça, quando necessário.</p>
+            </div>
+
+            <div class="diferencial">
+                <div class="icone">
+                    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="14" rx="1"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </div>
+                <h3>Atendimento online</h3>
+                <p>Possibilidade de atendimento à distância, com envio de documentos e reuniões por videochamada.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     FAQ
+     ============================================ -->
+<section class="faq" id="faq">
+    <div class="container">
+        <div class="section-header center">
+            <span class="subtitulo-secao">Perguntas Frequentes</span>
+            <h2>Dúvidas comuns sobre <em>direito previdenciário</em></h2>
+            <p>Respostas iniciais para algumas das questões mais recorrentes. A análise definitiva depende da avaliação do caso.</p>
+        </div>
+
+        <div class="faq-lista">
+            <details class="faq-item">
+                <summary>
+                    <span class="faq-titulo">Tenho direito à aposentadoria?</span>
+                    <span class="icone-plus"></span>
+                </summary>
+                <div class="faq-resposta">
+                    Para responder com segurança, é preciso analisar o seu tempo de contribuição, a idade, a categoria de segurado e o histórico de vínculos no CNIS. Cada modalidade de aposentadoria tem regras próprias, e existem também as chamadas regras de transição. A consulta inicial serve justamente para verificar em qual regra você se enquadra e qual é a opção mais vantajosa.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>
+                    <span class="faq-titulo">Meu benefício foi negado. O que posso fazer?</span>
+                    <span class="icone-plus"></span>
+                </summary>
+                <div class="faq-resposta">
+                    Uma negativa do INSS não significa que o direito não existe. Em muitos casos, é possível apresentar recurso administrativo ou ingressar com ação judicial, dependendo do motivo do indeferimento. O primeiro passo é analisar a carta de concessão ou indeferimento e o processo administrativo para entender exatamente o que o INSS considerou ausente ou insuficiente.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>
+                    <span class="faq-titulo">O atendimento pode ser realizado de forma online?</span>
+                    <span class="icone-plus"></span>
+                </summary>
+                <div class="faq-resposta">
+                    Sim. O escritório atende presencialmente e também à distância, por videochamada. Os documentos podem ser enviados de forma digital, com segurança, e as reuniões são marcadas conforme a disponibilidade do cliente. Esse formato permite atender pessoas de diferentes localidades sem prejuízo da qualidade técnica do trabalho.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>
+                    <span class="faq-titulo">Quais documentos preciso para a análise inicial?</span>
+                    <span class="icone-plus"></span>
+                </summary>
+                <div class="faq-resposta">
+                    Para a primeira avaliação, normalmente são solicitados documentos pessoais (RG, CPF), CNIS atualizado, carteira de trabalho, carnês de contribuição (quando houver) e, no caso de benefícios já indeferidos, a carta do INSS e o processo administrativo. Caso falte algum documento, é possível orientar como obtê-lo durante o atendimento.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>
+                    <span class="faq-titulo">É possível revisar um benefício que já recebo?</span>
+                    <span class="icone-plus"></span>
+                </summary>
+                <div class="faq-resposta">
+                    Em alguns casos, sim. Existem teses revisionais que podem aumentar o valor do benefício, dependendo da data de concessão, dos períodos contributivos e dos cálculos aplicados pelo INSS. A análise da carta de concessão e do histórico de contribuições permite verificar se há margem técnica para revisão.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>
+                    <span class="faq-titulo">Quanto tempo demora um processo previdenciário?</span>
+                    <span class="icone-plus"></span>
+                </summary>
+                <div class="faq-resposta">
+                    O prazo varia bastante conforme o tipo de pedido e a via escolhida. Processos administrativos no INSS têm prazos legais, mas frequentemente são ultrapassados. Já as ações judiciais dependem do trâmite do Judiciário e da complexidade da causa. Durante a consulta, é apresentada uma estimativa realista, sem garantias artificiais.
+                </div>
+            </details>
+        </div>
+    </div>
+</section>
+
+<!-- ARTIGOS DA ÁREA -->
+<section class="artigos-secao" id="artigos">
+    <div class="container">
+        <div class="section-header center">
+            <span class="subtitulo-secao">Conteúdo Jurídico</span>
+            <h2>Artigos sobre <em>Direito Previdenciário</em></h2>
+        </div>
+        <div class="artigos-grid" id="artigosArea"></div>
+        <div class="artigos-ver-mais">
+            <a href="noticias.html">Ver todos os artigos</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     CTA FINAL
+     ============================================ -->
+<section class="cta-final">
+    <div class="container">
+        <div class="cta-final-content">
+            <span class="subtitulo-secao">Vamos conversar</span>
+            <h2>Seu benefício foi negado ou sua aposentadoria <em>está em dúvida?</em></h2>
+            <p>Envie uma mensagem com um breve resumo da sua situação. A análise inicial é feita com atenção e seriedade, sem compromisso prévio.</p>
+            <a href="https://wa.me/5500000000000" class="btn btn-primario" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     RODAPÉ
+     ============================================ -->
+<footer class="rodape" id="contato">
+    <div class="container">
+        <div class="rodape-grid">
+            <div class="rodape-marca">
+                <a href="#topo" class="logo">
+                    <img src="kit/jr.png" alt="JR" class="logo-jr">
+                    <span class="logo-divisor"></span>
+                    <span class="logo-texto">
+                        <span class="logo-nome">João Romitti</span>
+                        <span class="logo-tagline">Advocacia</span>
+                    </span>
+                </a>
+                <p>João Romitti Advocacia — dedicado ao Direito Previdenciário, com atuação em aposentadorias, benefícios do INSS, revisões e planejamento previdenciário.</p>
+            </div>
+
+            <div>
+                <h4>Contato</h4>
+                <ul class="rodape-contato">
+                    <li>
+                        <span class="label">WhatsApp</span>
+                        <a href="https://wa.me/5500000000000" target="_blank" rel="noopener">(00) 00000-0000</a>
+                    </li>
+                    <li>
+                        <span class="label">Telefone</span>
+                        <a href="tel:+5500000000000">(00) 0000-0000</a>
+                    </li>
+                    <li>
+                        <span class="label">E-mail</span>
+                        <a href="mailto:contato@joaoromitti.adv.br">contato@joaoromitti.adv.br</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Escritório</h4>
+                <ul class="rodape-contato">
+                    <li>
+                        <span class="label">Endereço</span>
+                        Av. Exemplo, nº 000<br>
+                        Sala 00 — Bairro<br>
+                        Cidade — UF<br>
+                        CEP 00000-000
+                    </li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Institucional</h4>
+                <ul class="rodape-links">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#areas">Áreas de atuação</a></li>
+                    <li><a href="#atendimento">Atendimento</a></li>
+                    <li><a href="#">Aviso legal</a></li>
+                    <li><a href="#">Política de privacidade</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="rodape-bottom">
+            <p class="rodape-aviso">As informações deste site possuem caráter exclusivamente informativo e não substituem consulta jurídica individualizada.</p>
+            <p class="rodape-copy">© 2026 João Romitti Advocacia</p>
+        </div>
+    </div>
+</footer>
+
+<!-- ============================================
+     BOTÃO FLUTUANTE WHATSAPP
+     ============================================ -->
+<a href="https://wa.me/5500000000000" class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+<script src="js/artigos.js"></script>
+<script src="js/artigos-render.js"></script>
+<script>
+    ARTIGOS_renderGrid('artigosArea', { area: 'previdenciario' });
+</script>
+</body>
+</html>
